@@ -48,9 +48,26 @@ export const experience = [
 export const projects = [
   {
     venue: "Final I",
+    name: "PhishScan",
+    subtitle: "Phishing email triage CLI",
+    period: "Dec 2026 – Present",
+    scoreline: { left: "8-step", leftLabel: "SOC triage", right: "31", rightLabel: "Pytest tests" },
+    stats: [
+      { value: "SPF · DKIM · DMARC", label: "Auth checks" },
+      { value: "IOCs", label: "Auto-extracted" },
+      { value: "PDF / JSON", label: "Risk-scored reports" },
+    ],
+    points: [
+      "Python CLI that triages .eml files offline — sender, SPF/DKIM/DMARC, headers, links, attachments and content — extracts IOCs and produces a risk-scored verdict following an 8-step SOC triage method.",
+      "Detects lookalike domains, link mismatches and risky attachments. Validated on a real Microsoft 365 phishing email, backed by 31 pytest tests.",
+    ],
+    tags: ["Python", "Email Security", "IOC Extraction", "SOC Triage", "pytest"],
+  },
+  {
+    venue: "Final II",
     name: "Active Deception Framework",
     subtitle: "Web Attack Detection",
-    period: "Jul 2026 – Present",
+    period: "Jul 2026 – Nov 2026",
     scoreline: { left: "94.3%", leftLabel: "Detection recall", right: "0", rightLabel: "False positives" },
     stats: [
       { value: "99", label: "Seeded trials" },
@@ -60,11 +77,12 @@ export const projects = [
     points: [
       "Conceived the core idea: response-side \"bait\" probes and a consistent decoy environment that actively provoke attackers into revealing themselves, instead of waiting passively for evidence.",
       "Owned offensive testing — SQL injection, IDOR, SSRF, credential stuffing and CSRF against the team's target app, including browser-driven and LLM-agent adversaries — to build the attack corpus and stress-test the detection engine.",
+      "Co-authored the resulting paper, \"Pricing Deception: Deciding When a Web Attack Detector Should Probe\", presented at ITI 2026, NIT Agartala.",
     ],
-    tags: ["Deception", "SQLi", "IDOR", "SSRF", "CSRF", "LLM Agents"],
+    tags: ["Deception", "SQLi", "IDOR", "SSRF", "CSRF", "LLM Agents", "Published research"],
   },
   {
-    venue: "Final II",
+    venue: "Final III",
     name: "Audio Steganography & Crypto Tool",
     subtitle: "Covert channel research",
     period: "Jul 2025 – Nov 2025",
@@ -84,13 +102,15 @@ export const projects = [
 
 export const skills = [
   { group: "Weapons of choice", items: ["Burp Suite", "SQLmap", "Metasploit", "Nmap", "Wireshark"] },
-  { group: "Language", items: ["Python"] },
-  { group: "Training ground", items: ["Kali Linux", "Postman"] },
+  { group: "Languages", items: ["Python", "Bash"] },
+  { group: "Identity & access", items: ["Keycloak", "OAuth 2.0 / OIDC", "OpenLDAP", "LDIF · ldapsearch", "slapd · systemd"] },
+  { group: "Training ground", items: ["Kali Linux", "Windows", "Postman", "curl"] },
   { group: "Mentality", items: ["Critical Thinking", "Problem Solving", "Emotional Intelligence", "Communication"] },
 ];
 
 export const trophies = [
-  { title: "TryHackMe — Top 4%", detail: "Global ranking · 115 rooms · 321-day streak", year: "Ongoing", tier: "major" },
+  { title: "Research paper — ITI 2026", detail: "Presented \"Pricing Deception: Deciding When a Web Attack Detector Should Probe\" (co-author) · NIT Agartala", year: "Nov 2026", tier: "major" },
+  { title: "TryHackMe — Top 3%", detail: "Global ranking · 158 rooms · 398-day streak", year: "Ongoing", tier: "major" },
   { title: "Love at First Breach CTF", detail: "Top 50 finisher — Web App Sec & AI prompt injection", year: "2026", tier: "major" },
   { title: "E-Suraksha Hackathon", detail: "Top 10 nationwide", year: "2023", tier: "major" },
   { title: "Hacker Holidays", detail: "Web, AI Security, Cloud, Forensics & OSINT challenges", year: "Completed", tier: "minor" },

@@ -245,7 +245,7 @@ ul li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 10p
 .signing__body h3 { font-size: clamp(26px, 3.4vw, 36px); }
 
 /* ───────── Finals ───────── */
-.finals { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.finals { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 24px; }
 .final {
   background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
   padding: 28px; box-shadow: var(--shadow);
