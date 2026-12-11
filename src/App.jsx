@@ -286,7 +286,7 @@ function Preview({ id, kitObj }) {
     case "transfer":
       return (
         <div className="pv">
-          <p className="pv__lead">Open to internships & junior pentesting roles.</p>
+          <p className="pv__lead">Open to internships & entry-level roles in pentesting, IAM and security.</p>
           <p className="pv__mail">{profile.email}</p>
           <p className="pv__status">● Transfer window open</p>
         </div>

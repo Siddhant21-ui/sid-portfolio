@@ -214,8 +214,9 @@ export function Transfer({ min }) {
       <ScreenHead min={min} kicker="Contact" title="Transfer Request" />
       <div className="transfer__box" data-reveal style={{ "--i": 1 }}>
         <p className="transfer__lead">
-          Open to internships and junior roles in <b>web application penetration testing</b>, red teaming and
-          vulnerability research. If your squad needs someone who thinks like the attacker — let’s talk.
+          Open to internships and entry-level cybersecurity roles in <b>web application penetration testing</b>,
+          red teaming, vulnerability research and <b>identity &amp; access management (IAM)</b>. If your squad needs
+          someone who thinks like the attacker and knows how to lock the doors — let’s talk.
         </p>
         <div className="transfer__links">
           <a className="btn btn--primary" href={`mailto:${profile.email}`}>{profile.email}</a>
